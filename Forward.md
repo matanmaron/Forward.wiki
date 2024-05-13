@@ -1,5 +1,5 @@
 # **Play Now**
-https://matanmaron.itch.io/forward
+https://github.com/matanmaron/Forward/blob/main/Assets/forward.png
 
 # **Forward**
 ![image](https://github.com/matanmaron/Forward/assets/38442407/15b9e447-03f4-4a57-999d-19f2728899ef)
