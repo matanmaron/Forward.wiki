@@ -1,8 +1,8 @@
 # **Play Now**
-https://github.com/matanmaron/Forward/blob/main/Assets/forward.png
+https://matanmaron.itch.io/forward
 
 # **Forward**
-![image](https://github.com/matanmaron/Forward/assets/38442407/15b9e447-03f4-4a57-999d-19f2728899ef)
+![image](https://github.com/matanmaron/Forward/blob/main/Assets/forward.png)
 
 Forward is a game designed to bridge the gap between women and coding, created in collaboration with She Codes, an organization dedicated to helping women learn programming. The game was co-developed by Rebekah Tumasus, Alon Kfir, and Miri Nudelman.
 
